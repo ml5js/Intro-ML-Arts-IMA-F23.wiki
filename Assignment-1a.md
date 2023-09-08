@@ -10,4 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name -- [post title](post url)
 - Yining -- [my homework 1](http://1023.io)
-- So Yeon -- [Assignment 1a (week 0)] (https://syk-classdocu.notion.site/Assignment-1a-A-People-s-Guide-to-AI-c7a92656ddeb4e0cb34d87f50198ee73?pvs=4)
+- So Yeon -- [Assignment 1a] (https://syk-classdocu.notion.site/Assignment-1a-A-People-s-Guide-to-AI-c7a92656ddeb4e0cb34d87f50198ee73?pvs=4)
