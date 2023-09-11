@@ -1,7 +1,7 @@
 ## Instructions
 
-1. Review [Session 2 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/02_transfer_learning).
-2. Complete the [assignment as described at the bottom of the Session 2 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/02_transfer_learning#assignment-2) and post a link to your work below. -- **_Due Friday 9/23_**
+1. Review [Session 2 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/02_transfer_learning).
+2. Complete the [assignment as described at the bottom of the Session 2 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/02_transfer_learning#assignment-2) and post a link to your work below. -- **_Due Friday 9/23_**
 
 ### Post your work
 

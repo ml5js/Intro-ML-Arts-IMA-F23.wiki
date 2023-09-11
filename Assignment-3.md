@@ -1,6 +1,6 @@
 ## Instructions
 
-1. Review [Session 3 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/03_ml_models).
+1. Review [Session 3 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/03_ml_models).
 2. Complete the [assignment as described at the bottom of the Session 3 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/03_ml_models#assignment-3) and post a link to your work below. -- **_Due Friday 9/30 by 5 pm_**
 
 ### Post your work

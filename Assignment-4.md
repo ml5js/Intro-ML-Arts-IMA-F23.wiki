@@ -1,7 +1,7 @@
 ## Instructions
 
-1. Review [Session 4 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/04_training).
-2. Complete the [assignment as described at the bottom of the Session 4 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/blob/main/04_training/README.md#assignment-4) and post a link to your work below. -- **_Due Friday, Oct 7, 5 pm_**
+1. Review [Session 4 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/04_training).
+2. Complete the [assignment as described at the bottom of the Session 4 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob/main/04_training/README.md#assignment-4) and post a link to your work below. -- **_Due Friday, Oct 7, 5 pm_**
 
 ### Post your work
 

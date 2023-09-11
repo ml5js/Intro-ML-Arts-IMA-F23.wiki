@@ -1,7 +1,7 @@
 ## Instructions
 
-1. Review [Session 8 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/08_image_generation).
-2. Complete the [assignment as described at the bottom of the Session 8 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/08_image_generation/README.md#assignment-8) and post a link to your work below. -- **_Due Friday, Nov 4, 5pm_**
+1. Review [Session 8 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/08_image_generation).
+2. Complete the [assignment as described at the bottom of the Session 8 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/08_image_generation/README.md#assignment-8) and post a link to your work below. -- **_Due Friday, Nov 4, 5pm_**
 
 ### Post your work
 

@@ -1,8 +1,8 @@
 ## Instructions
 
-1. Review [Session 1 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/00_intro).
+1. Review [Session 1 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/00_intro).
 2. Accept the invite to the class mailing list. If you prefer a different e-mail, let me know.
-3. Complete the [assignment as described on the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/00_intro#assignment-1a-due-friday-sep-9) and post a link to your work below. -- **_Due Friday, September 9_**
+3. Complete the [assignment as described on the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/00_intro) and post a link to your work below. -- **_Due Thursday, September 14_**
 
 ### Post your work
 
