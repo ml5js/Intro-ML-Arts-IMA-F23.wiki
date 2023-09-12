@@ -13,3 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon -- [Assignment 1a] (https://syk-classdocu.notion.site/Assignment-1a-A-People-s-Guide-to-AI-c7a92656ddeb4e0cb34d87f50198ee73?pvs=4)
 - Connie --[Assignment 1a] (https://www.notion.so/Assignment-1a-44a80bf4a7de4a939e9d52697fb7ba28?pvs=4)
 - Aditya -- [Assignment 1a] (https://wp.nyu.edu/ap7146_mymlablog/assignment-1a-a-peoples-guide-to-ai/)
+- Jess -- [Assignment 1a] (https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-1a)
