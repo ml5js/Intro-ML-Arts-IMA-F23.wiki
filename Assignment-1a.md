@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Connie --[Assignment 1a] (https://www.notion.so/Assignment-1a-44a80bf4a7de4a939e9d52697fb7ba28?pvs=4)
 - Aditya -- [Assignment 1a] (https://wp.nyu.edu/ap7146_mymlablog/assignment-1a-a-peoples-guide-to-ai/)
 - Jess -- [Assignment 1a] (https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-1a)
+- Bryan Wen -- [Assignment 1a] (https://same-warbler-cd7.notion.site/402ee3efef63455bb3706528d2951a26?v=018f95a5d23c47f3b22159138bb14e78&pvs=4)
