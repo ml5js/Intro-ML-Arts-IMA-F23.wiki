@@ -22,3 +22,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Sirui -- [Assignment 1a](https://siruiwang.notion.site/Assignment-1a-63136e752c68402fab58c0ce2e45c004?pvs=4)
 - Yuntian Zhao -- [Assignment 1a](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/09/09/assignment-1a/)
 - Joonha Yu --[Assignment 1a](https://docs.google.com/document/d/1BmCia_jhM31RMtXAOfBNWDBA-t62V-pAdlx6AYhwAF4)
+- Annie -- [Assignment 1a](https://drive.google.com/drive/folders/1KLpLwroLClUfTYDsN7-fa4SdNBujWi42?usp=sharing)
