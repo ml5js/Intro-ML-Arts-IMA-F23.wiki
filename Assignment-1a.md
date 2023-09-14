@@ -17,4 +17,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Bryan Wen -- [Assignment 1a] (https://same-warbler-cd7.notion.site/402ee3efef63455bb3706528d2951a26?v=018f95a5d23c47f3b22159138bb14e78&pvs=4)
 - Yizhen -- [Assignment 1a](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4)
 - Andrew -- [Assignment 1A] (https://www.notion.so/Assignment-1A-7e7d0d9e0b484448ab4ce070061d770d?pvs=4)
+- Jacenia -- [Assignment 1a] (https://www.notion.so/Week-1-71c90c4e54284c6b841d24c8f77db95b?pvs=4)
 
