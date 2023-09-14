@@ -1,1 +1,0 @@
-Ricky Zhang - [Assignment 1a](https://www.notion.so/ML5-Weekly-Blogs-026c040fad6c4daeb4db53fdbee70503?pvs=4)
