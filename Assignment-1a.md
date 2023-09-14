@@ -24,3 +24,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Joonha Yu --[Assignment 1a](https://docs.google.com/document/d/1BmCia_jhM31RMtXAOfBNWDBA-t62V-pAdlx6AYhwAF4)
 - Annie -- [Assignment 1a](https://drive.google.com/drive/folders/1KLpLwroLClUfTYDsN7-fa4SdNBujWi42?usp=sharing)
 - Ricky Zhang -- [Assignment 1a](https://www.notion.so/ML5-Weekly-Blogs-026c040fad6c4daeb4db53fdbee70503?pvs=4)
+- Zoey Zhang -- [Assignment 1a](https://www.notion.so/Blog-1-637db07ad1254db59e71261bd3c5ca85)
