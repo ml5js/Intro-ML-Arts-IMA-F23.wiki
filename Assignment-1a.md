@@ -20,4 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jacenia -- [Assignment 1a] (https://www.notion.so/Week-1-71c90c4e54284c6b841d24c8f77db95b?pvs=4)
 - Vicky -- [Assignment 1a] (https://www.notion.so/Assignment-1-6a6bdaf3116a43ac89b7b425e00cd0a9?pvs=4)
 - Sirui -- [Assignment 1a](https://siruiwang.notion.site/Assignment-1a-63136e752c68402fab58c0ce2e45c004?pvs=4)
-* Yuntian Zhao -- [Assignment 1a](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/09/09/assignment-1a/)
+- Yuntian Zhao -- [Assignment 1a](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/09/09/assignment-1a/)
