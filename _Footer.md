@@ -1,1 +1,0 @@
-* Yuntian Zhao -- [Assignment 1a](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/09/09/assignment-1a/)
