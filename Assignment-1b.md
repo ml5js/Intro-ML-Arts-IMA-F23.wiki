@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Aditya Pandhare -- [Assignment 1b](https://wp.nyu.edu/ap7146_mymlablog/category/week-1/)
 - Jacenia -- [Assignment 1b](https://obvious-swing-2d4.notion.site/Week-2-ce00e2f7e9914f4caa7e7926d4eaf908?pvs=4)
 - Flynn -- [Assignment 1b](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/assignment-1b-imagenet-mobilenet-data-classification/)
+- Ricky --[Assignment 1b](https://www.notion.so/Week-2-3e21fed1b219481e808c41316f5aa466?pvs=4)
