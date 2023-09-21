@@ -22,3 +22,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Sirui -- [Assignment 1b](https://siruiwang.notion.site/Assignment-1b-41ef3d57afae42b3badc35525df7b2cb)
 - Andrew -- [Assignment 1b](https://www.notion.so/Assignment-1B-c23604e0937a415bbf6a6fc62d5db7c6)
 - Yuntian Zhao -- [Assignment 1b](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/09/21/assignment-1b/)
+- Vicky -- [Assignment 1b](https://worried-decade-1de.notion.site/HW-1b-5880d44cd0384a8d83875b33ed60b463?pvs=4)
