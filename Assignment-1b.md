@@ -13,3 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jessica -- [[Assignment 1b]](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-1b)
 - Joonha Yu -- [Assignment 1b](https://github.com/d7uzm/MLA-Assignment/blob/main/A02/assignment.md)
 - Bryan Wen -- [Assignment 1b](https://www.notion.so/Assignment-1b-36723edda8be42bf9814d461adc3106f?pvs=4)
+- Aditya Pandhare -- [Assignment 1b](https://wp.nyu.edu/ap7146_mymlablog/category/week-1/)
