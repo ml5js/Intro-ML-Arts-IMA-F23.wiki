@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon --[Assignment 1b](https://syk-classdocu.notion.site/Week-1-d6923433b28e47ecb8ca6fd7d106fce0?pvs=4)
 - Connie Hu --[Assignment 1b](https://cold-wildebeest-16a.notion.site/Assignment-1b-cdc3e6031adf4a998cbbcc3fd3f10e99?pvs=4)
 - Jessica -- [[Assignment 1b]](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-1b)
+- Bryan Wen -- [Assignment 1b](https://www.notion.so/Assignment-1b-36723edda8be42bf9814d461adc3106f?pvs=4)
