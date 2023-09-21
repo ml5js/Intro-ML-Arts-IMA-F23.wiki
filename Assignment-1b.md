@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Ricky --[Assignment 1b](https://www.notion.so/Week-2-3e21fed1b219481e808c41316f5aa466?pvs=4)
 - Annie -- [Assignment 1b](https://docs.google.com/document/d/1X1xOI4qqeLiKfsL0TsZW53RGGmgqYP_Ug-e7VL71Iok/edit?usp=drive_link)
 - Yizhen -- [Assignment 1b](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4)
+- Sirui -- [Assignment 1b](https://siruiwang.notion.site/Assignment-1b-41ef3d57afae42b3badc35525df7b2cb)
