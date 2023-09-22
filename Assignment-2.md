@@ -7,4 +7,5 @@
 
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 
-- Name - [title blog post](url), [title p5 sketch](url)
+- Name - [title blog post](url), [title p5 sketch](URL)
+- So Yeon - [Assignment 2](https://syk-classdocu.notion.site/Week-2-b3ce7db423d44f188bba31f068e06067?pvs=4), [Rock, Scissors, Papers](https://editor.p5js.org/syk524@nyu.edu/sketches/eZ6JZ32vJ)
