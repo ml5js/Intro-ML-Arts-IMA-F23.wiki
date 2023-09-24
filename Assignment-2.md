@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [title blog post](url), [title p5 sketch](URL)
 - So Yeon - [Assignment 2](https://syk-classdocu.notion.site/Week-2-b3ce7db423d44f188bba31f068e06067?pvs=4), [Rock, Scissors, Papers](https://editor.p5js.org/syk524@nyu.edu/sketches/eZ6JZ32vJ)
+- Aditya Pandhare - [Assignment 2](https://wp.nyu.edu/ap7146_mymlablog/category/week-2-posts/)
