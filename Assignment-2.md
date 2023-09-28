@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Bryan Wen - [Assignment 2](https://same-warbler-cd7.notion.site/Assignment-2-bbdeaafde92741c09e201bd61008fe1a?pvs=4), ["Snake Game"](https://editor.p5js.org/jw7895/sketches/ysEy356sX)
 - Annie Zhu - [Assignment 2](https://drive.google.com/drive/folders/17bnMCwyObNn1ABHE2dylr7fsuiURquAS?usp=drive_link)
 - Andrew Feng - [Assignment 2](https://www.notion.so/Assignment-2-f5abcef0bb26496181120c7cf1a46282?pvs=4)
+- Yizhen Xiang - [Assignment 2](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4)
