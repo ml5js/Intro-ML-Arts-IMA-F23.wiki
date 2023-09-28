@@ -11,7 +11,7 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon --[Assignment 1b](https://syk-classdocu.notion.site/Week-1-d6923433b28e47ecb8ca6fd7d106fce0?pvs=4)
 - Connie Hu --[Assignment 1b](https://cold-wildebeest-16a.notion.site/Assignment-1b-cdc3e6031adf4a998cbbcc3fd3f10e99?pvs=4)
 - Jessica -- [[Assignment 1b]](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-1b)
-- Joonha Yu -- [Assignment 1b](https://github.com/d7uzm/MLA-Assignment/blob/main/A02/assignment.md)
+- Joonha Yu -- [Assignment 1b](https://github.com/d7uzm/MLA-Assignment/blob/main/A01/assignment.md)
 - Bryan Wen -- [Assignment 1b](https://www.notion.so/Assignment-1b-36723edda8be42bf9814d461adc3106f?pvs=4)
 - Aditya Pandhare -- [Assignment 1b](https://wp.nyu.edu/ap7146_mymlablog/category/week-1/)
 - Jacenia -- [Assignment 1b](https://obvious-swing-2d4.notion.site/Week-2-ce00e2f7e9914f4caa7e7926d4eaf908?pvs=4)
