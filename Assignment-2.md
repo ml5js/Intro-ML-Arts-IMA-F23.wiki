@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Annie Zhu - [Assignment 2](https://drive.google.com/drive/folders/17bnMCwyObNn1ABHE2dylr7fsuiURquAS?usp=drive_link)
 - Andrew Feng - [Assignment 2](https://www.notion.so/Assignment-2-f5abcef0bb26496181120c7cf1a46282?pvs=4)
 - Yizhen Xiang - [Assignment 2](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4)
+- Flynn Flanagan - [Assignment 2: Excavating AI](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/assignment-2-excavating-ai-reading-reflection/), [Assignment 2: image classifier reflection](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/assignment-2-image-emoji-classifier/), [p5.js Emoji Image Classifier](https://editor.p5js.org/kf1735/full/svt7-CFmJ)
