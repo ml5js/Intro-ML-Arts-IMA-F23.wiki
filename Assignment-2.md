@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Aditya Pandhare - [Assignment 2](https://wp.nyu.edu/ap7146_mymlablog/category/week-2-posts/), [Whistle Maniac](https://editor.p5js.org/awesomeadi00/sketches/BYodBmB4O)
 - Connie Hu - [Assignment 2]( https://cold-wildebeest-16a.notion.site/Assignment-2-07e0465e56954c9a8796de789a6e584f?pvs=4), [Drum Machine](https://editor.p5js.org/conniehu25/sketches/0DlMXw_0W)
 - Joonha Yu - [Assignment 2](https://github.com/d7uzm/MLA-Assignment/blob/main/A02/assignment.md)
+- Sirui - [Assignment 2](https://siruiwang.notion.site/Assignment-2-b69ae1ad90dc4effbae1857e0f8d1f00?pvs=4), [⬆️ ⬇️ ⬅️ ➡️](https://editor.p5js.org/sirui/sketches/my5_8cTF1)
