@@ -11,7 +11,7 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon - [Assignment 2](https://syk-classdocu.notion.site/Week-2-b3ce7db423d44f188bba31f068e06067?pvs=4), [Rock, Scissors, Papers](https://editor.p5js.org/syk524@nyu.edu/sketches/eZ6JZ32vJ)
 - Aditya Pandhare - [Assignment 2](https://wp.nyu.edu/ap7146_mymlablog/category/week-2-posts/), [Whistle Maniac](https://editor.p5js.org/awesomeadi00/sketches/BYodBmB4O)
 - Connie Hu - [Assignment 2]( https://cold-wildebeest-16a.notion.site/Assignment-2-07e0465e56954c9a8796de789a6e584f?pvs=4), [Drum Machine](https://editor.p5js.org/conniehu25/sketches/0DlMXw_0W)
-- Annie Zhu - [Assignment 2](https://drive.google.com/drive/folders/17bnMCwyObNn1ABHE2dylr7fsuiURquAS?usp=drive_link)
 - Joonha Yu - [Assignment 2](https://github.com/d7uzm/MLA-Assignment/blob/main/A02/assignment.md)
 - Sirui - [Assignment 2](https://siruiwang.notion.site/Assignment-2-b69ae1ad90dc4effbae1857e0f8d1f00?pvs=4), [⬆️ ⬇️ ⬅️ ➡️](https://editor.p5js.org/sirui/sketches/my5_8cTF1)
 - Bryan Wen - [Assignment 2](https://same-warbler-cd7.notion.site/Assignment-2-bbdeaafde92741c09e201bd61008fe1a?pvs=4), ["Snake Game"](https://editor.p5js.org/jw7895/sketches/ysEy356sX)
+- Annie Zhu - [Assignment 2](https://drive.google.com/drive/folders/17bnMCwyObNn1ABHE2dylr7fsuiURquAS?usp=drive_link)
