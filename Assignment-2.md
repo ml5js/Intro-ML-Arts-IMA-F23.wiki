@@ -23,3 +23,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Zoey Zhang -- [Assignment 2](https://grave-savory-7e5.notion.site/blog-3-4e4be57f7eda466e956bed354bd29863?pvs=4)
 - Vicky Wang --[Assignment 2](https://worried-decade-1de.notion.site/HW-2-34a6ccaa5bf4473cbd423bdec5aa87ed?pvs=https://worried-decade-1de.notion.site/HW-2-34a6ccaa5bf4473cbd423bdec5aa87ed?pvs=4)
 - Ricky Zhang -- [Assignment 2](https://www.notion.so/Week-3-b234b60c877748a4be41b277c4e5a90d?pvs=4)
+- Jacenia Li -- [Assignment 2](https://obvious-swing-2d4.notion.site/Week-3-a1f9d1f8cf58414fa95699c061dfc197?pvs=4)
