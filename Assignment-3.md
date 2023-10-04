@@ -10,4 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [title blog post](url), [title p5 sketch](URL)
 - So Yeon - [Week 3](https://syk-classdocu.notion.site/Week-3-445112c89ea64293a2e48d6e7dd9683f?pvs=4), [Distortion with Wrists](https://editor.p5js.org/syk524@nyu.edu/sketches/VstxnTDl-), [Interactive Hi with Left-Hand](https://editor.p5js.org/syk524@nyu.edu/sketches/CYKXUFGaU)
 - Aditya Pandhare - [Week 3](https://wp.nyu.edu/ap7146_mymlablog/category/week-3-posts/), [Elemental Power](https://editor.p5js.org/awesomeadi00/sketches/aa7kVqx9a)
-
+- Joonha Yu - [Assignment 3](https://github.com/d7uzm/MLA-Assignment/blob/main/A03/Assignment.md), [HandPose Color](https://editor.p5js.org/ob2sd/sketches/b8dsFQsTH)
