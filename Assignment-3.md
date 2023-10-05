@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Aditya Pandhare - [Week 3](https://wp.nyu.edu/ap7146_mymlablog/category/week-3-posts/), [Elemental Power](https://editor.p5js.org/awesomeadi00/sketches/aa7kVqx9a)
 - Joonha Yu - [Assignment 3](https://github.com/d7uzm/MLA-Assignment/blob/main/A03/Assignment.md), [HandPose Color](https://editor.p5js.org/ob2sd/sketches/b8dsFQsTH)
 - Andrew Feng - [Assignment 3](https://www.notion.so/Assignment-3-c80df50847be467bb224b37842f1e585?pvs=4), [Hand Video Manipulation](https://editor.p5js.org/Andr0543/sketches/FLiL4uKh_)
+- Bryan Wen - [Assignment 3](https://same-warbler-cd7.notion.site/Assignment-3-42193940a6c945a7a9fbf1f50d7f0fd4?pvs=4), [alphabet](https://editor.p5js.org/jw7895/sketches/ogKwHMEXJ)
