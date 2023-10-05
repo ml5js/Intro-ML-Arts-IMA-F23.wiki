@@ -21,3 +21,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Sirui - [Assignment 3](https://siruiwang.notion.site/Assignment-3-e5b8526b0ce94ed1ae3de4bb7e5dbf7c?pvs=4), [Handpose](https://editor.p5js.org/sirui/sketches/HINCRkH-J)
 - Flynn Flanagan - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/model-and-data-biography-reflections/)
 - Jacenia - [Assignment 3](https://obvious-swing-2d4.notion.site/Week-5-cdd5186661e94308bcd83b7b6f0fa1a4?pvs=4)
+- Vicky - [Assignment 3](https://worried-decade-1de.notion.site/HW3-9b2ecf78b3b34ed7a47b64c1ee48ad75?pvs=4)
