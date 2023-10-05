@@ -22,3 +22,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Flynn Flanagan - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/model-and-data-biography-reflections/)
 - Jacenia - [Assignment 3](https://obvious-swing-2d4.notion.site/Week-5-cdd5186661e94308bcd83b7b6f0fa1a4?pvs=4)
 - Vicky - [Assignment 3](https://worried-decade-1de.notion.site/HW3-9b2ecf78b3b34ed7a47b64c1ee48ad75?pvs=4)
+- Zoey - [Assignment 3](https://grave-savory-7e5.notion.site/blog-4-c412a8bce9ab46f8a96ac4425406c0fe?pvs=4), [Drums](https://editor.p5js.org/jz5821/sketches/KxU5FXT1M)
