@@ -12,7 +12,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Aditya Pandhare - [Week 3](https://wp.nyu.edu/ap7146_mymlablog/category/week-3-posts/), [Elemental Power](https://editor.p5js.org/awesomeadi00/sketches/aa7kVqx9a)
 - Joonha Yu - [Assignment 3](https://github.com/d7uzm/MLA-Assignment/blob/main/A03/Assignment.md), [HandPose Color](https://editor.p5js.org/ob2sd/sketches/b8dsFQsTH)
 - Andrew Feng - [Assignment 3](https://www.notion.so/Assignment-3-c80df50847be467bb224b37842f1e585?pvs=4), [Hand Video Manipulation](https://editor.p5js.org/Andr0543/sketches/FLiL4uKh_)
-- Bryan Wen - [Assignment 3](https://same-warbler-cd7.notion.site/Assignment-3-42193940a6c945a7a9fbf1f50d7f0fd4?pvs=4), [alphabet](https://editor.p5js.org/jw7895/sketches/ogKwHMEXJ)
+- Bryan Wen - [Assignment 3](https://same-warbler-cd7.notion.site/Assignment-3-42193940a6c945a7a9fbf1f50d7f0fd4?pvs=4), [colorPose](https://editor.p5js.org/jw7895/sketches/ogKwHMEXJ)
 - Connie Hu - [Assignment 3](https://cold-wildebeest-16a.notion.site/Assignment-3-3db09e0d7d9444ae8bc440fdc16f58b6?pvs=4), [PoseNet Drum Machine](https://editor.p5js.org/conniehu25/sketches/quZDoQrKY)
 - Ricky Zhang - [Assignment 3](https://www.notion.so/Week-4-35e4670e5d724f2c99f7dce15354e4b3)
 - Yuntian Zhao - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/10/05/assignment-3/), [Raise Your Hand To Play Music](https://editor.p5js.org/yz8005/sketches/Zxwy4zTJj)
