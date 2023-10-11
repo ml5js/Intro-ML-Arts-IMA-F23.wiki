@@ -11,7 +11,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Name -- [post title](post url)
 - Yining -- [my homework 1](http://1023.io)
 - So Yeon -- [Assignment 1a](https://syk-classdocu.notion.site/Assignment-1a-A-People-s-Guide-to-AI-c7a92656ddeb4e0cb34d87f50198ee73?pvs=4)
-- Connie --[Assignment 1a](https://cold-wildebeest-16a.notion.site/Assignment-1a-44a80bf4a7de4a939e9d52697fb7ba28?pvs=4)
+- Connie --[Assignment 1a](https://ch3926.notion.site/Assignment-1a-44a80bf4a7de4a939e9d52697fb7ba28?pvs=4)
 - Aditya -- [Assignment 1a](https://wp.nyu.edu/ap7146_mymlablog/assignment-1a-a-peoples-guide-to-ai/)
 - Jess -- [Assignment 1a](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-1a)
 - Bryan Wen -- [Assignment 1a](https://same-warbler-cd7.notion.site/402ee3efef63455bb3706528d2951a26?v=018f95a5d23c47f3b22159138bb14e78&pvs=4)
