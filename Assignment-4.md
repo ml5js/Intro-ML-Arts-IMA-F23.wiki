@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Andrew Feng - [Assignment 4](https://www.notion.so/Assignment-4-6873a29fdbcc4f7981d05fee362d08b1?pvs=11_), [Smiling Bright](https://editor.p5js.org/Andr0543/sketches/Y9AwMRQWS)
 - Flynn Flanagan - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/?p=134&preview=true)
 - Bryan Wen - [Assignment 4](https://same-warbler-cd7.notion.site/Assignment-4-853f162f352846db9537181f1341b637?pvs=4), [Emo-gif](https://editor.p5js.org/BryanWen/sketches/_GKjySIa7)
+-Jessica Dai - [Assignment 4](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-4), [Catching Star](https://editor.p5js.org/yjd/sketches/LST92s6nk)
