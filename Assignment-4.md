@@ -16,9 +16,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Andrew Feng - [Assignment 4](https://www.notion.so/Assignment-4-6873a29fdbcc4f7981d05fee362d08b1?pvs=11_), [Smiling Bright](https://editor.p5js.org/Andr0543/sketches/Y9AwMRQWS)
 - Flynn Flanagan - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/?p=134&preview=true)
 - Bryan Wen - [Assignment 4](https://same-warbler-cd7.notion.site/Assignment-4-853f162f352846db9537181f1341b637?pvs=4), [Emo-gif](https://editor.p5js.org/BryanWen/sketches/_GKjySIa7)
-
-Jessica Dai - [Assignment 4](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-4), [Catching Star](https://editor.p5js.org/yjd/sketches/LST92s6nk)
-
+- Jessica Dai - [Assignment 4](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-4), [Catching Star](https://editor.p5js.org/yjd/sketches/LST92s6nk)
 - Jacenia Li - [Assignment 4](https://obvious-swing-2d4.notion.site/Week-6-847a250310b944b985900e7a87ff421e?pvs=4)
 - Yizhen Xiang - [Assignment 4](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4), [sing a silent song](https://editor.p5js.org/yx2979/sketches/XV6OUvIaN)
 - Tina Zhao - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/10/12/assignment-4/),[Opening Mouth](https://editor.p5js.org/yz8005/sketches/mG7wlzpEk)
