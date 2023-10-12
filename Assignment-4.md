@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Joonha Yu [Assignment 4](https://github.com/d7uzm/MLA-Assignment/blob/main/A04/Assignment.md), [Mask](https://editor.p5js.org/ob2sd/sketches/PcXJMV0z1)
 - Aditya Pandhare [Assignment 4](https://wp.nyu.edu/ap7146_mymlablog/category/week-4-posts/), [Emotional Environment](https://editor.p5js.org/awesomeadi00/sketches/SBfaJ_IH6)
 - Connie Hu - [Assignment 4](https://ch3926.notion.site/Assignment-4-b67d534faa314cc38e06740d877fd537?pvs=4), [Pond Scum](https://editor.p5js.org/conniehu25/sketches/3avd2lBVs)
+- Sirui - [Assignment4](https://siruiwang.notion.site/Assignment-4-11b11a146cb543829a7a523ee0bfd44b?pvs=4), [Blink](https://editor.p5js.org/sirui/sketches/Yj6YzxcVHV)
