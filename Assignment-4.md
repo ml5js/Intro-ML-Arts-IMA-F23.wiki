@@ -14,4 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Connie Hu - [Assignment 4](https://ch3926.notion.site/Assignment-4-b67d534faa314cc38e06740d877fd537?pvs=4), [Pond Scum](https://editor.p5js.org/conniehu25/sketches/3avd2lBVs)
 - Sirui - [Assignment4](https://siruiwang.notion.site/Assignment-4-11b11a146cb543829a7a523ee0bfd44b?pvs=4), [Blink](https://editor.p5js.org/sirui/sketches/Yj6YzxcVHV)
 - Andrew Feng - [Assignment 4](https://www.notion.so/Assignment-4-6873a29fdbcc4f7981d05fee362d08b1?pvs=11_), [Smiling Bright](https://editor.p5js.org/Andr0543/sketches/Y9AwMRQWS)
-- Flynn Flanagan [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/?p=134&preview=true)
+- Flynn Flanagan - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-flanaganmlarts/?p=134&preview=true)
