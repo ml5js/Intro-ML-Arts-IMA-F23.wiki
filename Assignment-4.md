@@ -23,4 +23,4 @@ Jessica Dai - [Assignment 4](https://jessicadai1018.wixsite.com/yunxi-jessica-da
 - Yizhen Xiang - [Assignment 4](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4), [sing a silent song](https://editor.p5js.org/yx2979/sketches/XV6OUvIaN)
 - Tina Zhao - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/10/12/assignment-4/),[Opening Mouth](https://editor.p5js.org/yz8005/sketches/mG7wlzpEk)
 - Zoey Zhang - [Assignment 4](https://grave-savory-7e5.notion.site/blog5-517f72a0ac2649119f33348421714905?pvs=4), [scratch art](https://editor.p5js.org/jz5821/sketches/K2ck1JqyG)
-- Vicky Wang -[Assignment 4](https://worried-decade-1de.notion.site/HW4-093cda90c4a74bf194ec42c80caf6105?pvs=4)
+- Vicky Wang -[Assignment 4](https://worried-decade-1de.notion.site/HW4-093cda90c4a74bf194ec42c80caf6105?pvs=4),[hungry](https://editor.p5js.org/vvki/sketches/heDXpG5O3)
