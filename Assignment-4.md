@@ -22,4 +22,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Tina Zhao - [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/10/12/assignment-4/),[Opening Mouth](https://editor.p5js.org/yz8005/sketches/mG7wlzpEk)
 - Zoey Zhang - [Assignment 4](https://grave-savory-7e5.notion.site/blog5-517f72a0ac2649119f33348421714905?pvs=4), [scratch art](https://editor.p5js.org/jz5821/sketches/K2ck1JqyG)
 - Vicky Wang -[Assignment 4](https://worried-decade-1de.notion.site/HW4-093cda90c4a74bf194ec42c80caf6105?pvs=4),[hungry](https://editor.p5js.org/vvki/sketches/heDXpG5O3)
-- Ricky Zhang [Assignment 4](https://www.notion.so/Week-5-e654ad76ffb34f9eaf3f1e2863c5e47f?pvs=4)
+- Ricky Zhang [Assignment 4](https://www.notion.so/Week-5-e654ad76ffb34f9eaf3f1e2863c5e47f?pvs=4), [Hologram Mask](https://editor.p5js.org/rickyz18972/sketches/_TkI80SUv)
