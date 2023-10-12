@@ -1,7 +1,7 @@
 ## Instructions
 
 1. Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/tree/main/05_hand).
-2. Complete the [assignment as described at the bottom of the Session 5 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob/main/04_face/README.md#assignment-4) and post a link to your work below. -- **_Due Thursday, Oct 19, 5 pm_**
+2. Complete the [assignment as described at the bottom of the Session 5 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob/main/05_hand/README.md#assignment-5) and post a link to your work below. -- **_Due Thursday, Oct 19, 5 pm_**
 
 ### Post your work
 
