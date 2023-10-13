@@ -23,4 +23,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Zoey Zhang - [Assignment 4](https://grave-savory-7e5.notion.site/blog5-517f72a0ac2649119f33348421714905?pvs=4), [scratch art](https://editor.p5js.org/jz5821/sketches/K2ck1JqyG)
 - Vicky Wang -[Assignment 4](https://worried-decade-1de.notion.site/HW4-093cda90c4a74bf194ec42c80caf6105?pvs=4),[hungry](https://editor.p5js.org/vvki/sketches/heDXpG5O3)
 - Ricky Zhang [Assignment 4](https://www.notion.so/Week-5-e654ad76ffb34f9eaf3f1e2863c5e47f?pvs=4), [Hologram Mask](https://editor.p5js.org/rickyz18972/sketches/_TkI80SUv)
-- Annie Zhu [Assignment 4](https://docs.google.com/document/d/1XEFv54nHQqghRgwhaI33ghMRqw15U1enP79jQbSPYZg/edit?usp=sharing)[Color Sample Face](https://editor.p5js.org/user0001995/sketches/JS0AI8O47)
+- Annie Zhu [Assignment 4](https://docs.google.com/document/d/1XEFv54nHQqghRgwhaI33ghMRqw15U1enP79jQbSPYZg/edit?usp=sharing), [Color Sample Face](https://editor.p5js.org/user0001995/sketches/JS0AI8O47)
