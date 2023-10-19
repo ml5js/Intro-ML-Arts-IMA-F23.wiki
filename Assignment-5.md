@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Aditya Pandhare - [Assignment 5](https://wp.nyu.edu/ap7146_mymlablog/category/week-5-posts/), [Hand Canvas](https://editor.p5js.org/awesomeadi00/sketches/SCFD6Ywng)
 - Annie - [Assignment 5](https://drive.google.com/drive/folders/1zeI9DIIWHMJYPdM4S1xXrqsRCLJ-Cail?usp=share_link), [Automatic Prayer](https://editor.p5js.org/user0001995/sketches/ez08NPK5P)
 - Jacenia - [Assignment 5](https://obvious-swing-2d4.notion.site/Week-7-52e3e2a37d0744aba30fe14d03193dea?pvs=4),[star hands](https://editor.p5js.org/tl3417/sketches/WQhvOVsI1)
+- Joonha Yu [Assignment 5](https://github.com/d7uzm/MLA-Assignment/blob/main/A05/Assignment.md), [Puppet Swim](https://editor.p5js.org/ob2sd/sketches/GoGZL0eJh)
