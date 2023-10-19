@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Sirui - [Assignment 5](https://siruiwang.notion.site/Assignment-5-fdd8131de2fa4a24b870630ad50d9b35?pvs=4), [OHH](https://editor.p5js.org/sirui/sketches/BsC5aZm8L)
 - Bryan Wen - [Assignment 5](https://same-warbler-cd7.notion.site/Assignment-5-4d0b247c486f4ab885c514481ad40aed?pvs=4), [EmoDraw](https://editor.p5js.org/BryanWen/sketches/3_bwO8DJ8)
 -Jessica Dai - [Assignment 5](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-5), [Random Shapes](https://editor.p5js.org/yjd/sketches/LXxVmmqjJ)
+- Connie Hu - [Assignment 5](https://ch3926.notion.site/Assignment-5-0db81a80d75e47ac8172b766750f5efd?pvs=4), [Laggy Sounds](https://editor.p5js.org/conniehu25/sketches/92MB3i3bQ)
