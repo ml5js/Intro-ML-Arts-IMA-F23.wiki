@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon - [Assignment 5](https://syk-classdocu.notion.site/Assignment-5-6e8383e5295445b0ba8e5d782bef3f68?pvs=4), [Flower Picker](https://editor.p5js.org/syk524@nyu.edu/sketches/qZmB4C4TS)
 - Aditya Pandhare - [Assignment 5](https://wp.nyu.edu/ap7146_mymlablog/category/week-5-posts/), [Hand Canvas](https://editor.p5js.org/awesomeadi00/sketches/SCFD6Ywng)
 - Annie - [Assignment 5](https://drive.google.com/drive/folders/1zeI9DIIWHMJYPdM4S1xXrqsRCLJ-Cail?usp=share_link), [Automatic Prayer](https://editor.p5js.org/user0001995/sketches/ez08NPK5P)
+- [Assignment 5](https://obvious-swing-2d4.notion.site/Week-7-52e3e2a37d0744aba30fe14d03193dea?pvs=4),[star hands](https://editor.p5js.org/tl3417/sketches/WQhvOVsI1)
