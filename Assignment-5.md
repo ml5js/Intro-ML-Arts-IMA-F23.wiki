@@ -20,3 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Connie Hu - [Assignment 5](https://ch3926.notion.site/Assignment-5-0db81a80d75e47ac8172b766750f5efd?pvs=4), [Laggy Sounds](https://editor.p5js.org/conniehu25/sketches/92MB3i3bQ)
 - Vicky - [Assignment 5](https://worried-decade-1de.notion.site/HW5-656f1647b5754591b44623591fca0a72?pvs=4),[change the star](https://editor.p5js.org/vvki/sketches/5A54sKKE0)
 - Tina - [Assignment 5](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/),[Bezier Love](https://editor.p5js.org/yz8005/sketches/iGyCYfZEe)
+- Yizhen - [Assignment 5](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d), [bowknot gloves](https://editor.p5js.org/yx2979/sketches/lfyjVi-Hg)
