@@ -10,7 +10,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [title blog post](url), [title p5 sketch](URL)
 - Aditya Pandhare [Assignment 6](https://wp.nyu.edu/ap7146_mymlablog/category/week-6-posts/), [Sentiment Detection](https://editor.p5js.org/awesomeadi00/sketches/NLivBdTeU)
 - Connie Hu [Assignment 6](https://ch3926.notion.site/Assignment-5-L2-Learning-Tool-244b8773ae224058ad07995b70332994?pvs=4), [Tool Simulation](https://editor.p5js.org/conniehu25/sketches/MH5i-2GLx)
-- Jacenia Li [Assignment 6](https://obvious-swing-2d4.notion.site/Week-8-920fd0b99b124452a9ebd2fbb8ff48d0?pvs=4), [Text Tones](https://editor.p5js.org/tl3417/sketches/G0NTKwZCF), [Pitch Lights] (https://editor.p5js.org/tl3417/sketches/YNRnr85eX)
+- Jacenia Li [Assignment 6](https://obvious-swing-2d4.notion.site/Week-8-920fd0b99b124452a9ebd2fbb8ff48d0?pvs=4), [Text Tones](https://editor.p5js.org/tl3417/sketches/G0NTKwZCF), [Pitch Lights](https://editor.p5js.org/tl3417/sketches/YNRnr85eX)
 - Andrew Feng [Assignment 6](https://www.notion.so/Assignment-5-8d2674ed0df148bbb5ecabf029025ecc?p=a7c7bb9d33c64a8ab4e00f52b161acd7&showMoveTo=true), [Bouncy Ball Chase](https://editor.p5js.org/Andr0543/sketches/3MZW8Q8Ca)
 - Bryan Wen - [Assignment 6](https://same-warbler-cd7.notion.site/Assignment-6-3e58a3becbb4494dabcc0edffa193295?pvs=4), [etch-a-sketch](https://editor.p5js.org/BryanWen/sketches/8vS23jVXs)
 - Sirui Wang - [Assignment 6](https://siruiwang.notion.site/Assignment-6-4aa91c5fc23c44d784ca8c99395e22f4?pvs=4), [OHH](https://editor.p5js.org/sirui/sketches/BsC5aZm8L)
