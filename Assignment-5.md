@@ -22,4 +22,3 @@ You are not required to make your posts publicly available, please see [these pr
 - Tina - [Assignment 5](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/),[Bezier Love](https://editor.p5js.org/yz8005/sketches/iGyCYfZEe)
 - Yizhen - [Assignment 5](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d), [bowknot gloves](https://editor.p5js.org/yx2979/sketches/lfyjVi-Hg)
 - Zoey - [Assignment 5](https://grave-savory-7e5.notion.site/blog-6-47ead248603f46e7a2cf757e6d570377?pvs=4),[Hush](https://editor.p5js.org/jz5821/sketches/uA9HRASAb)
-- Tina - [Assignment 5](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/10/26/assignment-6/),[Little Fox Controls the Traffic Lights](https://editor.p5js.org/yz8005/sketches/XgLt1VwuS)
