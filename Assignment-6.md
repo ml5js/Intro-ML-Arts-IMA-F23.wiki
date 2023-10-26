@@ -15,3 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Bryan Wen - [Assignment 6](https://same-warbler-cd7.notion.site/Assignment-6-3e58a3becbb4494dabcc0edffa193295?pvs=4), [etch-a-sketch](https://editor.p5js.org/BryanWen/sketches/8vS23jVXs)
 - Sirui Wang - [Assignment 6](https://siruiwang.notion.site/Assignment-6-4aa91c5fc23c44d784ca8c99395e22f4?pvs=4), [OHH](https://editor.p5js.org/sirui/sketches/BsC5aZm8L)
 - Jessica Dai - [Assignment 6](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-6), [Sound](https://editor.p5js.org/yjd/sketches/J-U0M5ApD)
+- Joonha Yu - [Assignment 6](https://github.com/d7uzm/MLA-Assignment/blob/main/A06/Assignment.md), [Shooting Range](https://editor.p5js.org/ob2sd/sketches/zRwrnbjKK)
