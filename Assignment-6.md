@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Sirui Wang - [Assignment 6](https://siruiwang.notion.site/Assignment-6-4aa91c5fc23c44d784ca8c99395e22f4?pvs=4), [OHH](https://editor.p5js.org/sirui/sketches/BsC5aZm8L)
 - Jessica Dai - [Assignment 6](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-6), [Sound](https://editor.p5js.org/yjd/sketches/J-U0M5ApD)
 - Joonha Yu - [Assignment 6](https://github.com/d7uzm/MLA-Assignment/blob/main/A06/Assignment.md), [Shooting Range](https://editor.p5js.org/ob2sd/sketches/zRwrnbjKK)
+- So Yeon Kim -[Assignment 6](https://syk-classdocu.notion.site/Assignment-6-701cc28d5b0d430bbd891178994af030?pvs=4), [Virtual Candle](https://editor.p5js.org/syk524@nyu.edu/sketches/LAsRWCN6x)
