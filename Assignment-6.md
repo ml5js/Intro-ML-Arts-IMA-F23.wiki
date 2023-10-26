@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Andrew Feng [Assignment 6](https://www.notion.so/Assignment-5-8d2674ed0df148bbb5ecabf029025ecc?p=a7c7bb9d33c64a8ab4e00f52b161acd7&showMoveTo=true), [Bouncy Ball Chase](https://editor.p5js.org/Andr0543/sketches/3MZW8Q8Ca)
 - Bryan Wen - [Assignment 6](https://same-warbler-cd7.notion.site/Assignment-6-3e58a3becbb4494dabcc0edffa193295?pvs=4), [etch-a-sketch](https://editor.p5js.org/BryanWen/sketches/8vS23jVXs)
 - Sirui Wang - [Assignment 6](https://siruiwang.notion.site/Assignment-6-4aa91c5fc23c44d784ca8c99395e22f4?pvs=4), [OHH](https://editor.p5js.org/sirui/sketches/BsC5aZm8L)
+-Jessica Dai - [Assignment 6](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-6), [Sound](<iframe src="https://editor.p5js.org/yjd/full/J-U0M5ApD"></iframe>)
