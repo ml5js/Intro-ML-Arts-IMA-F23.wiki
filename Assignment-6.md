@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [title blog post](url), [title p5 sketch](URL)
 - Aditya Pandhare [Assignment 6](https://wp.nyu.edu/ap7146_mymlablog/category/week-6-posts/), [Sentiment Detection](https://editor.p5js.org/awesomeadi00/sketches/NLivBdTeU)
+- Connie Hu [Assignment 6](https://ch3926.notion.site/Assignment-5-L2-Learning-Tool-244b8773ae224058ad07995b70332994?pvs=4), [Tool Simulation](https://editor.p5js.org/conniehu25/sketches/MH5i-2GLx)
