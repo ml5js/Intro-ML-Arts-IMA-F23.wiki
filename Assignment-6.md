@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon Kim -[Assignment 6](https://syk-classdocu.notion.site/Assignment-6-701cc28d5b0d430bbd891178994af030?pvs=4), [Virtual Candle](https://editor.p5js.org/syk524@nyu.edu/sketches/LAsRWCN6x)
 - Vicky - [Assignment 6](https://worried-decade-1de.notion.site/HW6-e0d2e3b963ca49a7b363e514fc7187f4?pvs=4), [hello](https://editor.p5js.org/vvki/sketches/xfNa_65ID)
 - Zoey - [Assignment 6](https://grave-savory-7e5.notion.site/assignment-6-873e10e3ec6d41febfdbf903f949cb08?pvs=4), [zoo](https://editor.p5js.org/jz5821/sketches/nhQZrztCE)
+- Annie - [Assignment 6](https://drive.google.com/drive/folders/17BtkvMA6RH2L3WhZrtW6xUGuUeD5snQy?usp=share_link), [Hate Me/My Heart Will Go On](https://editor.p5js.org/user0001995/sketches/lH3h2j7br)
