@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Joonha Yu - [Assignment 6](https://github.com/d7uzm/MLA-Assignment/blob/main/A06/Assignment.md), [Shooting Range](https://editor.p5js.org/ob2sd/sketches/zRwrnbjKK)
 - So Yeon Kim -[Assignment 6](https://syk-classdocu.notion.site/Assignment-6-701cc28d5b0d430bbd891178994af030?pvs=4), [Virtual Candle](https://editor.p5js.org/syk524@nyu.edu/sketches/LAsRWCN6x)
 - Vicky - [Assignment 6](https://worried-decade-1de.notion.site/HW6-e0d2e3b963ca49a7b363e514fc7187f4?pvs=4), [hello](https://editor.p5js.org/vvki/sketches/xfNa_65ID)
+- Zoey - [Assignment 6](https://editor.p5js.org/jz5821/sketches/nhQZrztCE), [zoo](https://editor.p5js.org/jz5821/sketches/nhQZrztCE)
