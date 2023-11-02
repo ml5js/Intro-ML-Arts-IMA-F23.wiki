@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Tina Zhao -[Assignment 7](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/11/02/assignment-7/), [TINA](https://editor.p5js.org/yz8005/sketches/BMNltK8e-)
 - Bryan Wen - [Assignment 7](https://same-warbler-cd7.notion.site/Assignment-7-8a327b20402b4115b02fd36abdb0c9b8?pvs=4), [JELLYTON](https://editor.p5js.org/BryanWen/sketches/IJ3SOaRRg)
 - Sirui Wang - [Assignment 7](https://siruiwang.notion.site/Assignment-7-17456781c9fa4f0d81a6ed4920e497cf?pvs=4), [Color Mouse](https://editor.p5js.org/sirui/sketches/cmB_mZAKz)
+- Annie Zhu - [Assignment 7](https://docs.google.com/document/d/1KT6A2_YSsTBPxloHRE1E_i16SGHfBM5C81u0WeB5Ino/edit?usp=sharing), [Hand camera](https://editor.p5js.org/user0001995/sketches/KDMN2SQoW)
