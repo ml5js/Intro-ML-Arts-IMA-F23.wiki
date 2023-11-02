@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon Kim -[Assignment 7](https://syk-classdocu.notion.site/Assignment-7-66dbc4e5b2ac49078860ba3f0699283b?pvs=4), [Identity](https://editor.p5js.org/syk524@nyu.edu/sketches/Z1DuUrwzj)
 - Connie Hu -[Assignment 7](https://ch3926.notion.site/Assignment-7-Detecting-Exam-Room-Foul-Play-26ccf0f6b2484de483056c15bdbfe7a5?pvs=4), [Detecting Foul Play](https://editor.p5js.org/conniehu25/full/kPVXKLzzo)
 - Tina Zhao -[Assignment 7](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/11/02/assignment-7/), [TINA](https://editor.p5js.org/yz8005/sketches/BMNltK8e-)
+- Bryan Wen - [Assignment 7](https://same-warbler-cd7.notion.site/Assignment-7-8a327b20402b4115b02fd36abdb0c9b8?pvs=4), [JELLYTON](https://editor.p5js.org/BryanWen/sketches/IJ3SOaRRg)
