@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [title blog post](url), [title p5 sketch](url)
 - Aditya Pandhare - [Assignment 7](https://wp.nyu.edu/ap7146_mymlablog/category/week-7-posts/), [Musical Handpose NN Training](https://editor.p5js.org/awesomeadi00/sketches/G8U4v3hzs)
 - So Yeon Kim -[Assignment 7](https://syk-classdocu.notion.site/Assignment-7-66dbc4e5b2ac49078860ba3f0699283b?pvs=4), [Identity](https://editor.p5js.org/syk524@nyu.edu/sketches/Z1DuUrwzj)
+- Connie Hu -[Assignment 7](https://ch3926.notion.site/Assignment-7-Detecting-Exam-Room-Foul-Play-26ccf0f6b2484de483056c15bdbfe7a5?pvs=4), [Exam Room Foul Play](https://editor.p5js.org/conniehu25/full/kPVXKLzzo)
