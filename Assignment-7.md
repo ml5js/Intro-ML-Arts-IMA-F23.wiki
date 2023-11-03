@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Annie Zhu - [Assignment 7](https://docs.google.com/document/d/1KT6A2_YSsTBPxloHRE1E_i16SGHfBM5C81u0WeB5Ino/edit?usp=sharing), [Hand camera](https://editor.p5js.org/user0001995/sketches/KDMN2SQoW)
 - Joonha Yu - [Assignment 7](https://github.com/d7uzm/MLA-Assignment/blob/main/A07/Assignment.md), [Handpose NN](https://editor.p5js.org/ob2sd/sketches/26fr1SNZf)
 - Andrew Feng - [Assignment 7](https://www.notion.so/Assignment-7-78b48d29a41945a78033801b79281e6c), [Focus Detector V2](https://editor.p5js.org/Andr0543/sketches/2CwQg7yEH)
+- Jacenia Li [Assignment 7](https://obvious-swing-2d4.notion.site/Week-9-c129687663fa484eaaf598ca09478afc?pvs=4), 
