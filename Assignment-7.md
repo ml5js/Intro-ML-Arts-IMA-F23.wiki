@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Joonha Yu - [Assignment 7](https://github.com/d7uzm/MLA-Assignment/blob/main/A07/Assignment.md), [Puppet Swim with NN](https://editor.p5js.org/ob2sd/sketches/j8QwcU4xE)
 - Andrew Feng - [Assignment 7](https://www.notion.so/Assignment-7-78b48d29a41945a78033801b79281e6c), [Focus Detector V2](https://editor.p5js.org/Andr0543/sketches/2CwQg7yEH)
 - Jacenia Li [Assignment 7](https://obvious-swing-2d4.notion.site/Week-9-c129687663fa484eaaf598ca09478afc?pvs=4), 
+- Yizhen Xiang [Assignment 7](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4), [YOU](https://editor.p5js.org/yx2979/sketches/GjOEnFzFM)
