@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Andrew Feng - [Assignment 7](https://www.notion.so/Assignment-7-78b48d29a41945a78033801b79281e6c), [Focus Detector V2](https://editor.p5js.org/Andr0543/sketches/2CwQg7yEH)
 - Jacenia Li [Assignment 7](https://obvious-swing-2d4.notion.site/Week-9-c129687663fa484eaaf598ca09478afc?pvs=4), 
 - Yizhen Xiang [Assignment 7](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4), [YOU](https://editor.p5js.org/yx2979/sketches/GjOEnFzFM)
+- Jessica Dai [Assignment 7](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-7), [Ball](https://editor.p5js.org/yjd/sketches/A2fr1PmAn)
