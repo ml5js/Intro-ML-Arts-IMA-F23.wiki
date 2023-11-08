@@ -20,3 +20,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jacenia Li [Assignment 7](https://obvious-swing-2d4.notion.site/Week-9-c129687663fa484eaaf598ca09478afc?pvs=4), 
 - Yizhen Xiang [Assignment 7](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4), [YOU](https://editor.p5js.org/yx2979/sketches/GjOEnFzFM)
 - Jessica Dai [Assignment 7](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-7), [Ball](https://editor.p5js.org/yjd/sketches/A2fr1PmAn)
+- Zoey Zhang [Assignment 7](https://grave-savory-7e5.notion.site/blog-7-cea86acaf4e143ceaad8193199ec0275?pvs=4), [Motion](https://editor.p5js.org/zoeyjvv41/sketches/2lIhAbGgU)
