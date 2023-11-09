@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 - So Yeon Kim - [D&D Character Bios](https://github.com/janelleshane/DnD_bios)
 - Annie - [Last.fm Music Tracking API Data](https://www.last.fm/api)
 - Joonha Yu - [Muffin vs chihuahua](https://www.kaggle.com/datasets/samuelcortinhas/muffin-vs-chihuahua-image-classification), [Other Similar Classifications](https://github.com/rcgc/chihuahua-muffin)
+- Connie Hu - [Interesting Datasets](https://ch3926.notion.site/Assignment-8-Dataset-65ae450f2e364c33b85ca0ca6513376d?pvs=4)
