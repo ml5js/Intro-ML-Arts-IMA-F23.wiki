@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Joonha Yu - [Muffin vs chihuahua](https://www.kaggle.com/datasets/samuelcortinhas/muffin-vs-chihuahua-image-classification), [Other Similar Classifications](https://github.com/rcgc/chihuahua-muffin)
 - Connie Hu - [Interesting Datasets](https://ch3926.notion.site/Assignment-8-Dataset-65ae450f2e364c33b85ca0ca6513376d?pvs=4)
 - Tina Zhao - [Dream Dataset](https://dreams.ucsc.edu/)
+- Andrew Feng - [Astrology Acronyms](https://lweb.cfa.harvard.edu/~gpetitpas/Links/Astroacro.html)
