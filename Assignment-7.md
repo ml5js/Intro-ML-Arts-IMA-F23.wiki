@@ -11,6 +11,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Aditya Pandhare - [Assignment 7](https://wp.nyu.edu/ap7146_mymlablog/category/week-7-posts/), [Musical Handpose NN Training](https://editor.p5js.org/awesomeadi00/sketches/G8U4v3hzs)
 - So Yeon Kim -[Assignment 7](https://syk-classdocu.notion.site/Assignment-7-66dbc4e5b2ac49078860ba3f0699283b?pvs=4), [Identity](https://editor.p5js.org/syk524@nyu.edu/sketches/Z1DuUrwzj)
 - Connie Hu -[Assignment 7](https://ch3926.notion.site/Assignment-7-Detecting-Exam-Room-Foul-Play-26ccf0f6b2484de483056c15bdbfe7a5?pvs=4), [Detecting Foul Play](https://editor.p5js.org/conniehu25/full/kPVXKLzzo)
+- Ricky Zhang - [Assignment 7](https://www.notion.so/Week-8-8a7187d65119452d838eccc386db1061), [Apple Headphone Controls](https://editor.p5js.org/rickyz18972/sketches/PMFkN8ZUN)
 - Tina Zhao -[Assignment 7](https://wp.nyu.edu/tischschoolofthearts-yuntian_zhao/2023/11/02/assignment-7/), [TINA](https://editor.p5js.org/yz8005/sketches/BMNltK8e-)
 - Bryan Wen - [Assignment 7](https://same-warbler-cd7.notion.site/Assignment-7-8a327b20402b4115b02fd36abdb0c9b8?pvs=4), [JELLYTON](https://editor.p5js.org/BryanWen/sketches/IJ3SOaRRg)
 - Sirui Wang - [Assignment 7](https://siruiwang.notion.site/Assignment-7-17456781c9fa4f0d81a6ed4920e497cf?pvs=4), [Color Mouse](https://editor.p5js.org/sirui/sketches/cmB_mZAKz)
