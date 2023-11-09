@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Aditya Pandhare - [Sleep Health and Lifestyle Dataset](https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset)
 - So Yeon Kim - [D&D Character Bios](https://github.com/janelleshane/DnD_bios)
 - Annie - [Last.fm Music Tracking API Data](https://www.last.fm/api)
+- Joonha Yu - [Muffin vs chihuahua](https://www.kaggle.com/datasets/samuelcortinhas/muffin-vs-chihuahua-image-classification), [Other Similar Classifications](https://github.com/rcgc/chihuahua-muffin)
