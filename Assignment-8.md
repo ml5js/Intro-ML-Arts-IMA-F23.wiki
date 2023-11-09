@@ -16,4 +16,5 @@ You are not required to make your posts publicly available, please see [these pr
 - Tina Zhao - [Dream Dataset](https://dreams.ucsc.edu/)
 - Andrew Feng - [Astrology Acronyms](https://lweb.cfa.harvard.edu/~gpetitpas/Links/Astroacro.html)
 - Sirui - [Harry Potter Spells](https://www.kaggle.com/datasets/gulsahdemiryurek/harry-potter-dataset?select=Spells.csv)
-- Bryan Wen - [Assignment 8- Interesting Dataset](https://same-warbler-cd7.notion.site/Assignment-8-9d0bb3045ca743ae80d837edf55cc839?pvs=4)
+- Bryan Wen - [Assignment 8- Interesting Dataset](https://same-warbler-cd7.notion.site/Assignment-8-9d0bb3045ca743ae80d837edf55cc839?pvs=4) 
+- Zoey Zhang - [Datasets](https://www.notion.so/assignment-8-e97a9944ff374c9e9272b79afc24ece3)
