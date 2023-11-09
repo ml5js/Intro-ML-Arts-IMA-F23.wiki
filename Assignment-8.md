@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Bryan Wen - [Assignment 8- Interesting Dataset](https://same-warbler-cd7.notion.site/Assignment-8-9d0bb3045ca743ae80d837edf55cc839?pvs=4) 
 - Zoey Zhang - [Colors of Van Gogh](https://www.kaggle.com/datasets/pointblanc/colors-of-van-gogh)
 - Vicky Wang -[adoptable dogs in the US](https://www.kaggle.com/datasets/thedevastator/adoptable-dogs-in-the-us/data)
+- Jacenia Li - [dataset](https://obvious-swing-2d4.notion.site/Week-10-28a91e910af14f9f92f77c0cf828403d?pvs=4)
