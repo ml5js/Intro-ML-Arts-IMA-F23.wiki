@@ -21,4 +21,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Yizhen Xiang [Assignment 7](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4), [YOU](https://editor.p5js.org/yx2979/sketches/GjOEnFzFM)
 - Jessica Dai [Assignment 7](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-7), [Ball](https://editor.p5js.org/yjd/sketches/A2fr1PmAn)
 - Zoey Zhang [Assignment 7](https://grave-savory-7e5.notion.site/blog-7-cea86acaf4e143ceaad8193199ec0275?pvs=4), [Motion](https://editor.p5js.org/zoeyjvv41/sketches/2lIhAbGgU)
-- Vicky [https://worried-decade-1de.notion.site/HW7-fcbf79839c4f4ee395d99ce83648cdf4?pvs=4]
+- Vicky [Assignment 7](https://worried-decade-1de.notion.site/HW7-fcbf79839c4f4ee395d99ce83648cdf4?pvs=4)
