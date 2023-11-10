@@ -21,3 +21,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Vicky Wang -[adoptable dogs in the US](https://www.kaggle.com/datasets/thedevastator/adoptable-dogs-in-the-us/data)
 - Jacenia Li - [dataset](https://obvious-swing-2d4.notion.site/Week-10-28a91e910af14f9f92f77c0cf828403d?pvs=4)
 - Jessica Dai - [dataset](https://www.kaggle.com/datasets/nelgiriyewithana/top-spotify-songs-2023), [blog](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment-8)
+- Yizhen xiang - [Assignment 8](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4)
