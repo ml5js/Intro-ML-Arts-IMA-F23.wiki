@@ -6,3 +6,4 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 
 - Name - [title blog post](url), [title p5 sketch](url), Runway email
 - Name - syk524@nyu.edu
+- Aditya Pandhare - Runway email: ap7146@nyu.edu
