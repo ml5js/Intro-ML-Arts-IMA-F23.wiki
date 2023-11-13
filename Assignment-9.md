@@ -1,6 +1,6 @@
 ## Instructions
 
-Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F22/tree/main/06_data). Complete the [assignment 9](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob/main/09_data/README.md#assignment) and post a link to your work below. -- **_Due Thursday, Nov 16, 5 pm. Please add runway email at the end of Wendesday_** (You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.)
+Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob/main/09_data). Complete the [assignment 9](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob/main/09_data/README.md#assignment) and post a link to your work below. -- **_Due Thursday, Nov 16, 5 pm. Please add runway email at the end of Wendesday_** (You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.)
 
 - Please leave your email to log into app.runwayml.com below so I can add you to a plan.
 
