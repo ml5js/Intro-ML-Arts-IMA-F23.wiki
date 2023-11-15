@@ -14,6 +14,7 @@ You are not required to make your posts publicly available, please see [these pr
 - Joonha Yu - [Muffin vs chihuahua](https://www.kaggle.com/datasets/samuelcortinhas/muffin-vs-chihuahua-image-classification), [Other Similar Classifications](https://github.com/rcgc/chihuahua-muffin)
 - Connie Hu - [Interesting Datasets](https://ch3926.notion.site/Assignment-8-Dataset-65ae450f2e364c33b85ca0ca6513376d?pvs=4)
 - Tina Zhao - [Dream Dataset](https://dreams.ucsc.edu/)
+- Ricky Zhang - [Assignment 8](https://www.notion.so/Week-9-10fcc82e93fc4d82be3d7346d6292182)
 - Andrew Feng - [Astrology Acronyms](https://lweb.cfa.harvard.edu/~gpetitpas/Links/Astroacro.html)
 - Sirui - [Harry Potter Spells](https://www.kaggle.com/datasets/gulsahdemiryurek/harry-potter-dataset?select=Spells.csv)
 - Bryan Wen - [Assignment 8- Interesting Dataset](https://same-warbler-cd7.notion.site/Assignment-8-9d0bb3045ca743ae80d837edf55cc839?pvs=4) 
