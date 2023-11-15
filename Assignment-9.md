@@ -11,3 +11,4 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 - Jessica Dai - yjd2005@nyu.edu
 - Vicky - rw3145@nyu.edu
 - Zoey Zhang - jz5821@nyu.edu
+- Bryan Wen - jw7895@nyu.edu
