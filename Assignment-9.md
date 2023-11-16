@@ -18,3 +18,4 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 - Yizhen Xiang - yx2979@nyu.edu
 - Sirui Wang - sw5546@nyu.edu
 - Andrew Feng - [Assignment 9](https://www.notion.so/Assignment-7-78b48d29a41945a78033801b79281e6c?p=6dfdb70217bc4e3d94ee337c30165216&showMoveTo=true), [Picky Art Critic](https://editor.p5js.org/Andr0543/sketches/oFFn815zW), af4502@nyu.edu
+- Yuntian Zhao - yz8005@nyu.edu
