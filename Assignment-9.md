@@ -13,7 +13,7 @@ Please leave your email to log into app.runwayml.com below so I can add you to a
 - Bryan Wen - jw7895@nyu.edu
 - So Yeon - [Assignment 9](https://syk-classdocu.notion.site/Assignment-9-1870f1ac3a504214b38d7ee37c78390a?pvs=4), [sketch](https://editor.p5js.org/syk524@nyu.edu/sketches/_wvLRpOoJ), syk524@nyu.edu
 - Joonha Yu - [Do you see a cat?](https://editor.p5js.org/ob2sd/sketches/xMClmPWzx) runwayml.unseeing826@passinbox.com
-- Annie Zhu - az2561@nyu.edu
+- Annie Zhu - [Assignment 9](https://docs.google.com/document/d/1hE3VtSGTVHsTTgEGDxaY3EFlWnUel6-rldowqirGZVQ/edit?usp=drive_link), [working with last.fm](https://editor.p5js.org/user0001995/sketches/Sdd6j8ktS), az2561@nyu.edu
 - Jacenia Li - tl3417@nyu.edu, [Assignment 9]https://obvious-swing-2d4.notion.site/Week-11-bc995d7db1ed489e9392fab86a15496e?pvs=4
 - Yizhen Xiang - yx2979@nyu.edu
 - Sirui Wang - sw5546@nyu.edu
