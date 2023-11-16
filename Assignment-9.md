@@ -5,13 +5,13 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 - Please leave your email to log into app.runwayml.com below so I can add you to a plan.
 
 - Name - [title blog post](url), [title p5 sketch](url), Runway email
-- So Yeon - syk524@nyu.edu
 - Aditya Pandhare - ap7146@nyu.edu
 - Connie Hu - [Assignment 9](https://ch3926.notion.site/Assignment-9-Doodle-Draw-17099e6920f240948c90322868c4bae0?pvs=4), [sketch](https://editor.p5js.org/conniehu25/sketches/YRSlx47UX), ch3926@nyu.edu
 - Jessica Dai - yjd2005@nyu.edu
 - Vicky - rw3145@nyu.edu
 - Zoey Zhang - jz5821@nyu.edu
 - Bryan Wen - jw7895@nyu.edu
+- So Yeon - [Assignment 9](https://syk-classdocu.notion.site/Assignment-9-1870f1ac3a504214b38d7ee37c78390a?pvs=4), [sketch](https://editor.p5js.org/syk524@nyu.edu/sketches/_wvLRpOoJ)syk524@nyu.edu
 - Joonha Yu - runwayml.unseeing826@passinbox.com
 - Annie Zhu - az2561@nyu.edu
 - Jacenia Li - tl3417@nyu.edu
