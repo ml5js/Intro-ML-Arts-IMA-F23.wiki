@@ -14,3 +14,4 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 - Bryan Wen - jw7895@nyu.edu
 - Joonha Yu - runwayml.unseeing826@passinbox.com
 - Annie Zhu - az2561@nyu.edu
+- Jacenia Li - tl3417@nyu.edu
