@@ -11,7 +11,7 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 - Vicky - rw3145@nyu.edu
 - Zoey Zhang - jz5821@nyu.edu
 - Bryan Wen - jw7895@nyu.edu
-- So Yeon - [Assignment 9](https://syk-classdocu.notion.site/Assignment-9-1870f1ac3a504214b38d7ee37c78390a?pvs=4), [sketch](https://editor.p5js.org/syk524@nyu.edu/sketches/_wvLRpOoJ)syk524@nyu.edu
+- So Yeon - [Assignment 9](https://syk-classdocu.notion.site/Assignment-9-1870f1ac3a504214b38d7ee37c78390a?pvs=4), [sketch](https://editor.p5js.org/syk524@nyu.edu/sketches/_wvLRpOoJ), syk524@nyu.edu
 - Joonha Yu - runwayml.unseeing826@passinbox.com
 - Annie Zhu - az2561@nyu.edu
 - Jacenia Li - tl3417@nyu.edu
