@@ -7,7 +7,7 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 - Name - [title blog post](url), [title p5 sketch](url), Runway email
 - Aditya Pandhare - ap7146@nyu.edu
 - Connie Hu - [Assignment 9](https://ch3926.notion.site/Assignment-9-Doodle-Draw-17099e6920f240948c90322868c4bae0?pvs=4), [sketch](https://editor.p5js.org/conniehu25/sketches/YRSlx47UX), ch3926@nyu.edu
-- Jessica Dai - [Assignment 9](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment), [Drawing Filter ](https://editor.p5js.org/yjd/sketches/1Wa97dxiN), yjd2005@nyu.edu
+- Jessica Dai - [Assignment 9](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment), [Sketch ](https://editor.p5js.org/yjd/sketches/1Wa97dxiN), yjd2005@nyu.edu
 - Vicky - rw3145@nyu.edu
 - Zoey Zhang - jz5821@nyu.edu
 - Bryan Wen - jw7895@nyu.edu
