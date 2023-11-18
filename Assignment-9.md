@@ -12,7 +12,7 @@ Please leave your email to log into app.runwayml.com below so I can add you to a
 - Zoey Zhang - [Assignment 9](https://grave-savory-7e5.notion.site/assignment-9-2162faac391d4795bd497e1f8a026268?pvs=4), [Sketch](https://editor.p5js.org/zoeyjvv41/sketches/dCFBECBY_), jz5821@nyu.edu
 - Bryan Wen - [DoodleNet with Magic Clear](https://editor.p5js.org/BryanWen/sketches/3uGCKiY71),jw7895@nyu.edu
 - So Yeon - [Assignment 9](https://syk-classdocu.notion.site/Assignment-9-1870f1ac3a504214b38d7ee37c78390a?pvs=4), [sketch](https://editor.p5js.org/syk524@nyu.edu/sketches/_wvLRpOoJ), syk524@nyu.edu
-- Joonha Yu - [Do you see a cat?](https://editor.p5js.org/ob2sd/sketches/xMClmPWzx) runwayml.unseeing826@passinbox.com
+- Joonha Yu - [Assignment 9](https://github.com/d7uzm/MLA-Assignment/blob/main/A09/Assignment.md), [Do you see a cat?](https://editor.p5js.org/ob2sd/sketches/xMClmPWzx) runwayml.unseeing826@passinbox.com
 - Annie Zhu - [Assignment 9](https://docs.google.com/document/d/1hE3VtSGTVHsTTgEGDxaY3EFlWnUel6-rldowqirGZVQ/edit?usp=drive_link), [working with last.fm](https://editor.p5js.org/user0001995/sketches/Sdd6j8ktS), az2561@nyu.edu
 - Jacenia Li - tl3417@nyu.edu, [Assignment 9](https://obvious-swing-2d4.notion.site/Week-11-bc995d7db1ed489e9392fab86a15496e?pvs=4)
 - Yizhen Xiang - yx2979@nyu.edu
