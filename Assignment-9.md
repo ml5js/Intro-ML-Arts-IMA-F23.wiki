@@ -5,7 +5,7 @@ Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F23/blob
 Please leave your email to log into app.runwayml.com below so I can add you to a plan.
 
 - Name - [title blog post](url), [title p5 sketch](url), Runway email
-- Aditya Pandhare - [Assignment 9](), [Face Doodle Net](https://editor.p5js.org/awesomeadi00/sketches/eFWg_XOKE), ap7146@nyu.edu
+- Aditya Pandhare - [Assignment 9](https://wp.nyu.edu/ap7146_mymlablog/week-9-assignment-9-doodle-net-using-facemesh/), [Face Doodle Net](https://editor.p5js.org/awesomeadi00/sketches/eFWg_XOKE), ap7146@nyu.edu
 - Connie Hu - [Assignment 9](https://ch3926.notion.site/Assignment-9-Doodle-Draw-17099e6920f240948c90322868c4bae0?pvs=4), [sketch](https://editor.p5js.org/conniehu25/sketches/YRSlx47UX), ch3926@nyu.edu
 - Jessica Dai - [Assignment 9](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/assignment), [Sketch ](https://editor.p5js.org/yjd/sketches/1Wa97dxiN), yjd2005@nyu.edu
 - Vicky - [sketch](https://editor.p5js.org/vvki/sketches/NO40b3q9e),rw3145@nyu.edu
