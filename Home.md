@@ -9,7 +9,6 @@
 * [Assignment 7](Assignment-7)
 * [Assignment 8](Assignment-8)
 * [Assignment 9](Assignment-9)
-* [Assignment 10](Assignment-10)
 
 ## Final
 * [Final Proposals](Final-Proposals)
