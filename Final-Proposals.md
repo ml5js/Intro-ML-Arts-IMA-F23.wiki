@@ -6,3 +6,4 @@
 ## Thursday, 11/23
 
 - Name -- [blog title](post url), [slides title](slides URL)
+- Joonha Yu -- [Final Project Proposal](https://github.com/d7uzm/MLA-Assignment/blob/main/Final%20Project/Proposal.md), [Proposal Slide](https://docs.google.com/presentation/d/1n6IpbLblOBn2CzzvclTsQIK58naUu1RhPauLJVsHQAA/edit?usp=sharing)
