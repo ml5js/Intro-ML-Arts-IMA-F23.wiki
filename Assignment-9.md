@@ -17,6 +17,6 @@ Please leave your email to log into app.runwayml.com below so I can add you to a
 - Jacenia Li - tl3417@nyu.edu, [Assignment 9](https://obvious-swing-2d4.notion.site/Week-11-bc995d7db1ed489e9392fab86a15496e?pvs=4)
 - Yizhen Xiang - yx2979@nyu.edu
 - Sirui Wang - [Assignment9](https://www.notion.so/siruiwang/Assignment-9-f7b6086c8e464359b376f607a4156b1d?pvs=4), sw5546@nyu.edu
-- Ricky Zhang - rz2114@nyu.edu
+- Ricky Zhang - [Assignment 9](https://www.notion.so/Week-10-41dc128696f54fe1872bf7a6022670d9?pvs=4), [DoodleNet2.0](https://editor.p5js.org/rickyz18972/sketches/APifuF9ns), rz2114@nyu.edu
 - Andrew Feng - [Assignment 9](https://www.notion.so/Assignment-7-78b48d29a41945a78033801b79281e6c?p=6dfdb70217bc4e3d94ee337c30165216&showMoveTo=true), [Picky Art Critic](https://editor.p5js.org/Andr0543/sketches/oFFn815zW), af4502@nyu.edu
 - Yuntian Zhao - yz8005@nyu.edu, [CSV for UFO Research](https://editor.p5js.org/yz8005/sketches/tjiVBClYo)
