@@ -8,3 +8,4 @@
 - Name -- [blog title](post url), [slides title](slides URL)
 - Joonha Yu -- [Final Project Proposal](https://github.com/d7uzm/MLA-Assignment/blob/main/Final%20Project/Proposal.md), [Proposal Slide](https://docs.google.com/presentation/d/1n6IpbLblOBn2CzzvclTsQIK58naUu1RhPauLJVsHQAA/edit?usp=sharing)
 - So Yeon Kim --[Final Project Proposal](https://syk-classdocu.notion.site/Final-Proposal-Glitch-Identity-8fec86ffc7a1485b944d0839e7a3b09e?pvs=4), [Proposal Slide](https://www.figma.com/proto/9Qts9MXIWprOynsBQ3wUdQ/Useless-Machines?type=design&node-id=137-42&t=MbZ4UFr27amrKEal-1&scaling=contain&page-id=137%3A5&mode=design)
+- Connie -- [ml5 Keypoints Proposal](https://ch3926.notion.site/Final-Project-Proposal-2aa382d4da1748f79698b8d795ea2ce9?pvs=4), [Proposal Slides](https://docs.google.com/presentation/d/1rp56P-qXJlDfpzbr5lr3H5IR4kbmGs1YKaYUvGqrN0I/edit?usp=sharing)
