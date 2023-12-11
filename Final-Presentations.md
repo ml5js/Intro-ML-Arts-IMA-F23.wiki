@@ -23,7 +23,7 @@ Break 10min
 
 - [7:05-7:15]Ruohan Wang
 - [7:15-5:25]Sirui Wang
-- [7:25-7:35]So Yeon Kim [Glitch Identity](https://www.figma.com/proto/9Qts9MXIWprOynsBQ3wUdQ/Useless-Machines?type=design&node-id=189-526&t=b2HJLoyXV5sW3pfp-1&scaling=contain&page-id=188%3A2&starting-point-node-id=189%3A526&show-proto-sidebar=1&mode=design)
+- [7:25-7:35]So Yeon Kim [Glitch Identity](https://www.figma.com/file/9Qts9MXIWprOynsBQ3wUdQ/Useless-Machines?type=design&node-id=195%3A54&mode=design&t=OaADiJL6gt8Xu7eG-1)
 - [7:35-7:45]Jacenia Li
 - [7:45-7:55]Yizhen Xiang
 - [7:55-8:05]Yuntian Zhao
