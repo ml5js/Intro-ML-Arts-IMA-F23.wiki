@@ -11,7 +11,7 @@ Welcome 5:20
 - Name -- [title](URL)
 - [5:25-5:35]Aditya Pandhare [Elemental Mastery](https://docs.google.com/presentation/d/1-Pb9sGrlkSduzjmCRzp7IsuZgvQzfM6z/edit?usp=sharing&ouid=112953175349244899120&rtpof=true&sd=true), [Documentation](https://wp.nyu.edu/ap7146_mymlablog/category/final-project/)
 - [5:35-5:45]Andrew Feng [Picky Art Critic](https://docs.google.com/presentation/d/1OA6RKxaqAxF0q5kaVb7UPkGWr1-peiTvzm8DRsvEUKk/edit?usp=sharing), [Documentation](https://www.notion.so/Final-Project-Documentation-fb8b8f7315e04131a3d840f4b48093f2)
-- [5:45-5:55]Annie Zhu 
+- [5:45-5:55]Annie Zhu [Strange Loops](https://docs.google.com/presentation/d/1gXtat3pOikURYaFp3H1YdkTr612sqUj0OMyzKHoDYsg/edit?usp=sharing)
 - [5:55 - 6:05]Connie Hu [ml5 KeyPoints Tool](https://docs.google.com/presentation/d/1Zx-m7puC_6a_o8L6IQxzETy1B6tTjJrWxKdH-j3LSYk/edit?usp=sharing)
 - [6:05-6:15]Flynn Flanagan
 - [6:15-6:25]Bryan Wen
