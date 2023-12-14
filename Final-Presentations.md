@@ -17,7 +17,7 @@ Welcome 5:20
 - [6:15-6:25]Bryan Wen [Nearby](https://www.figma.com/file/fIRHq4JsctxRHFVDV9Qqj5/Fading-Nearby?type=design&node-id=0%3A1&mode=design&t=SyCd9Ebz2yvDJAOp-1)
 - [6:25-6:35]Zoey Zhang, Vicky Wang [Fit KIt](https://www.canva.com/design/DAF0Ldz_gpA/AI3bSWD4S_8OPjsoCbXu2A/edit)
 - [6:35-6:45]Joonha Yu [Documentation](https://github.com/d7uzm/MLA-Assignment/blob/main/Final%20Project/Documentation.md), [HandPoseAR](https://editor.p5js.org/ob2sd/sketches/s1JpGtH4N)
-- [6:45-6:55]Ricky Zhang
+- [6:45-6:55]Ricky Zhang, [Final Project Presentation](https://www.notion.so/Final-Assignment-b95a8ce0d57b4fc8b8614b8c3495a733?pvs=4)
 
 Break 10min
 
