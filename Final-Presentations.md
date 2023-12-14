@@ -16,7 +16,7 @@ Welcome 5:20
 - [6:05-6:15]Flynn Flanagan
 - [6:15-6:25]Bryan Wen
 - [6:25-6:35]Zoey Zhang
-- [6:35-6:45]Joonha Yu
+- [6:35-6:45]Joonha Yu [Documentation](https://github.com/d7uzm/MLA-Assignment/blob/main/Final%20Project/Documentation.md), [HandPoseAR](https://editor.p5js.org/ob2sd/sketches/s1JpGtH4N)
 - [6:45-6:55]Ricky Zhang
 
 Break 10min
