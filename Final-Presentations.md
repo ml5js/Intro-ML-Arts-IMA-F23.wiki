@@ -22,7 +22,7 @@ Welcome 5:20
 Break 10min
 
 - [7:05-7:15]Ruohan Wang
-- [7:15-5:25]Sirui Wang [Documentation] (https://siruiwang.notion.site/Final-Project-Presentation-4e7e0151c05d444ba53eb5533e20917a?pvs=4)
+- [7:15-5:25]Sirui Wang [Documentation](https://siruiwang.notion.site/Final-Project-Presentation-4e7e0151c05d444ba53eb5533e20917a?pvs=4)
 - [7:25-7:35]So Yeon Kim [Glitch Identity](https://www.figma.com/file/9Qts9MXIWprOynsBQ3wUdQ/Useless-Machines?type=design&node-id=195%3A54&mode=design&t=OaADiJL6gt8Xu7eG-1), [Documentation](https://syk-classdocu.notion.site/Final-Documentation-4bb1711397324d22b62b075da6ddd72e?pvs=4)
 - [7:35-7:45]Jacenia Li
 - [7:45-7:55]Yizhen Xiang [TOUCH_Slide](https://docs.google.com/presentation/d/1ChAz4Eiu2n5kcg9owm1r1KxfaRIvKEevMtwQbDVX8Yc/edit?usp=sharing), [Final Project Documentation](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4)
