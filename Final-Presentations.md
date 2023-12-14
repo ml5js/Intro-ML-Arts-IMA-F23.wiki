@@ -24,7 +24,7 @@ Break 10min
 - [7:05-7:15]Ruohan Wang (with Zoey)
 - [7:15-5:25]Sirui Wang [Documentation](https://siruiwang.notion.site/Final-Project-Presentation-4e7e0151c05d444ba53eb5533e20917a?pvs=4)
 - [7:25-7:35]So Yeon Kim [Glitch Identity](https://www.figma.com/file/9Qts9MXIWprOynsBQ3wUdQ/Useless-Machines?type=design&node-id=195%3A54&mode=design&t=OaADiJL6gt8Xu7eG-1), [Documentation](https://syk-classdocu.notion.site/Final-Documentation-4bb1711397324d22b62b075da6ddd72e?pvs=4)
-- [7:35-7:45]Jacenia Li
+- [7:35-7:45]Jacenia Li [decoding noises](https://docs.google.com/presentation/d/1bbKWxQOm89dxE90arbms-qZFTk9AAvIMFFY6GWYrXEc/edit?usp=sharing), , [Final Project Documentation](https://obvious-swing-2d4.notion.site/Week-13-Final-Documentation-aeb0e5c2778149a6a8bd8e0d127207c5?pvs=4)
 - [7:45-7:55]Yizhen Xiang [TOUCH_Slide](https://docs.google.com/presentation/d/1ChAz4Eiu2n5kcg9owm1r1KxfaRIvKEevMtwQbDVX8Yc/edit?usp=sharing), [Final Project Documentation](https://www.notion.so/Introduction-to-Machine-Learning-Yizhen-Xiang-47d8179994554f239da49108ff87ba4d?pvs=4)
 - [7:55-8:05]Yuntian Zhao [MossPillow](https://docs.google.com/presentation/d/1HQUio7AquqtTPHO6k8FBmLI0HU6oga-AJBDvOOBrJtE/edit?usp=sharing), [Documentation](https://docs.google.com/document/d/1kAQy2WP7bVVh2yIdheh6WKT-1U-QPHBbuYJAplEMvOw/edit)
 - [8:05-8:15]Jessica Dai [Documentation ](https://jessicadai1018.wixsite.com/yunxi-jessica-dai/post/final-project-documentation), [Presentation](https://www.canva.com/design/DAF26UP5dUs/FL_aLzQqUHTAcVOsxdYhTA/edit?utm_content=DAF26UP5dUs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
