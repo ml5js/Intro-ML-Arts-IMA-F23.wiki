@@ -15,7 +15,7 @@ Welcome 5:20
 - [5:55 - 6:05]Connie Hu [ml5 KeyPoints Tool](https://docs.google.com/presentation/d/1Zx-m7puC_6a_o8L6IQxzETy1B6tTjJrWxKdH-j3LSYk/edit?usp=sharing)
 - [6:05-6:15]Flynn Flanagan
 - [6:15-6:25]Bryan Wen
-- [6:25-6:35]Zoey Zhang
+- [6:25-6:35]Zoey Zhang, Vicky Wang [Fit KIt](https://www.canva.com/design/DAF0Ldz_gpA/AI3bSWD4S_8OPjsoCbXu2A/edit)
 - [6:35-6:45]Joonha Yu [Documentation](https://github.com/d7uzm/MLA-Assignment/blob/main/Final%20Project/Documentation.md), [HandPoseAR](https://editor.p5js.org/ob2sd/sketches/s1JpGtH4N)
 - [6:45-6:55]Ricky Zhang
 
